@@ -1,16 +1,15 @@
-## Hi there 👋
+# Greetings, I'm LiamCross34497
 
-<!--
-**LiamCross34497/LiamCross34497** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer · Exploring Kotlin
 
-Here are some ideas to get you started:
+> Code. Coffee. Repeat. | Frontend developer • Python & Django • conversational Estonian • history & violin 🌱
 
-- 🔭 I’m currently working on ...a
-- 🌱 I’m currently learning ...aa
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧪 Exploring databases
+- 📚 Learning Julia and TypeScript
+- 🔨 Building a local-first app
+- Learning Italian
+- Haskell, Kotlin, Swift & iOS, Python & FastAPI, SQL, Rust & WebAssembly
+- Into football and manga
+- A firm believer in good documentation
+
+_Feel free to reach out if something here resonates._
